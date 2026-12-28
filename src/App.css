@@ -3,8 +3,11 @@
 }
 
 .App-logo {
-  height: 40vmin;
-  pointer-events: none;
+  height: auto;
+  width: 180px;
+  max-width: 80%;
+  object-fit: contain;
+  animation: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
